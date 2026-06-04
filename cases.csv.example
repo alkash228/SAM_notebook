@@ -1,0 +1,3 @@
+name,video,prompt,export_stable_json
+vid1,D:\videos\clip01.mp4,person,false
+vid2,D:\videos\clip02.mp4,car,false
